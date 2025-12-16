@@ -28,9 +28,6 @@ I specialize in transforming complex technical data into strategic business insi
 
 ### 📂 Featured Projects
 
-#### 🛍️ [Vrinda Store Analysis](https://github.com/Sravani13Kasarla/VrindaStore_Analysis)
-*Python-based Exploratory Data Analysis (EDA) identifying sales drivers. Uses Pandas and Matplotlib to visualize consumer behavior.*
-
 #### 📈 [E-Commerce Sales Dashboard](https://github.com/Sravani13Kasarla/E-COMMERCE-SALES-DASHBOARD)
 *Advanced Visualization project focusing on regional performance KPIs and revenue trend forecasting.*
 
